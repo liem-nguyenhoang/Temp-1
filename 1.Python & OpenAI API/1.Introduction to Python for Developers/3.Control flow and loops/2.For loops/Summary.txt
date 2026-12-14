@@ -1,0 +1,13 @@
+In this lesson, you'll delve into automating repetitive tasks using loops, a crucial skill for developers. Loops help manage lengthy code efficiently, especially when processing multiple items. Here's what you'll learn:
+
+For Loops: Iterate over sequences like lists and strings.
+Iterables and Iterators: Understand how Python handles each element.
+Combining Loops with Conditionals: Make decisions based on loop results.
+Looping through Dictionaries: Use .items() for keys and values.
+Using range(): Repeat actions a set number of times.
+Here's a simple example:
+
+ingredients = ['flour', 'sugar', 'butter']
+for ingredient in ingredients:
+    print(ingredient)
+This prints each ingredient on a new line.

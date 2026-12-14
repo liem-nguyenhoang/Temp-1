@@ -1,0 +1,15 @@
+In this lesson, you'll explore how to use prompt templates with LangChain for modular and reusable LLM prompting.
+
+Understand the role of prompt templates as reusable recipes for LLM prompts.
+Learn to create prompt templates using LangChain's PromptTemplate class.
+Use dynamic insertion with curly braces for flexible input.
+Integrate prompt templates with LLMs using LangChain Expression Language (LCEL).
+Discover how to use chat message roles with ChatPromptTemplate.
+Here's a quick code example:
+
+from langchain import PromptTemplate
+
+template_string = "Explain the concept of {concept}."
+prompt_template = PromptTemplate.from_template(template_string)
+output = prompt_template.invoke({"concept": "modularity"})
+Now, dive into the exercises to apply these concepts!

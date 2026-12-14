@@ -1,0 +1,12 @@
+In this lesson, you'll explore how to guide OpenAI models for better responses using shot prompting. Here's a breakdown:
+
+Zero-shot prompting: No examples, just instructions.
+One-shot prompting: A single example to guide the model.
+Few-shot prompting: Multiple examples for enhanced context.
+Key applications include sentiment analysis, classification, and data extraction. For instance, assigning sentiment scores to restaurant reviews can be improved by providing examples.
+
+# One-shot prompt example
+reviews = ["The food was amazing!", "Service was slow."]
+example = "The ambiance was nice. -> 4"
+prompt = f"{example}\n{reviews[0]} ->"
+Experiment with different examples to see how they affect model responses.

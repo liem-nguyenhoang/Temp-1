@@ -1,0 +1,13 @@
+In this lesson, you'll learn about maintaining safety while using the OpenAI API. Key points include:
+
+Ensuring AI safety by following ethics and fairness guidelines.
+Using moderation APIs and adversarial testing to reduce unsafe content.
+Enhancing content safety with human oversight and user feedback.
+Securing API keys and using unique user IDs to prevent misuse.
+Here's a quick code snippet for generating unique user IDs in Python:
+
+import uuid
+
+unique_id = str(uuid.uuid4())
+print("Unique User ID:", unique_id)
+Remember to keep API keys secure and monitor usage. Let's dive into the exercises to apply these concepts!

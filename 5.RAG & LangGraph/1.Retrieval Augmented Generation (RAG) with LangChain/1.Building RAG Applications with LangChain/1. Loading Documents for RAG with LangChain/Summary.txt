@@ -1,0 +1,10 @@
+This lesson dives into the essentials of using LangChain for Retrieval Augmented Generation (RAG). You'll learn how to integrate external data into large language models, enhancing their responses with relevant context. Key points include:
+
+RAG Workflow: Embedding user queries, retrieving documents, and enriching model prompts.
+Document Loaders: Importing CSV, PDF, and HTML files using LangChain's loaders.
+Practical Example:
+from langchain.document_loaders import CSVLoader
+
+csv_loader = CSVLoader("path/to/your/file.csv")
+documents = csv_loader.load()
+This approach helps you build a robust knowledge base for more informed AI interactions. Now, let's get started with loading documents!

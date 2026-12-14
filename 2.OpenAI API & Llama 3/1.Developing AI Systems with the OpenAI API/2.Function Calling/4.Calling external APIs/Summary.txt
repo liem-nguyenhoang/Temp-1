@@ -1,0 +1,22 @@
+In this lesson, you'll learn how to use function calling to interact with external APIs, such as the Art Institute of Chicago's API, to retrieve data and enhance your applications. Here's what you'll cover:
+
+Understanding APIs and their role in software communication
+Using Python's 'requests' library to call APIs
+Creating a function, get_artwork, to fetch artwork recommendations
+Setting up Chat Completions and extracting keywords from user input
+Handling API responses and processing data
+Example code snippet:
+
+import requests
+import json
+
+def get_artwork(keyword):
+    url = "https://api.artic.edu/api/v1/artworks"
+    params = {'query': keyword}
+    response = requests.get(url, params=params)
+    return response.json()
+
+# Example usage
+artwork_data = get_artwork("seaside")
+print(artwork_data)
+Explore these concepts further in the exercises!

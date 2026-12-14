@@ -1,0 +1,29 @@
+In this lesson, you'll explore how to create custom chatbots using LangGraph. You'll learn about graph and agent states to manage chatbot workflows and build chatbots using nodes and edges.
+
+Key Points:
+
+Graph state organizes tasks like tool usage and LLM calls.
+Agent state tracks progress to determine task completion.
+Nodes represent functions; edges define connections.
+Code Snippet:
+
+from langchain_openai import ChatOpenAI
+from langgraph import StateGraph, START, END, add_messages
+
+# Initialize LLM and StateGraph
+llm = ChatOpenAI()
+state = State(messages=[])
+
+# Define chatbot node
+def chatbot(state):
+    return llm.invoke(state['messages'])
+
+# Build graph
+graph_builder = StateGraph(state)
+graph_builder.add_node(chatbot, label="chatbot")
+graph_builder.add_edge(START, chatbot)
+graph_builder.add_edge(chatbot, END)
+
+# Compile graph
+app = graph_builder.compile()
+This setup prepares you to build and run your first chatbot graph.

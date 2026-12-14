@@ -1,0 +1,11 @@
+In this lesson, you'll explore how to evaluate the performance of a RAG architecture by focusing on key components like retrieval and generation.
+
+Final Output Evaluation: Use LLMs to compare model outputs with reference answers for correctness.
+RAGAS Framework: Assess retrieval and generation with metrics like faithfulness and context precision.
+Faithfulness: Measures if generated outputs accurately represent retrieved documents.
+Context Precision: Evaluates the relevance of retrieved documents to the query.
+Here's a code snippet to evaluate string correctness:
+
+evaluator = LangChainStringEvaluator("qa", llm, prompt_template)
+score = evaluator.evaluate_strings(model_prediction, reference_answer, input_query)
+Dive into the exercises to apply these concepts!

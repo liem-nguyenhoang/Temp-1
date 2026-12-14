@@ -1,0 +1,20 @@
+In this lesson, you'll dive into the world of text summarization, a crucial natural language processing task. Here's what you'll learn:
+
+Summarization Types:
+
+Extractive: Selects key sentences from the text. Ideal for tasks needing accuracy like Legal Document Analysis.
+Abstractive: Generates new text, rephrasing for clarity. Perfect for News Article Summaries.
+Implementation:
+
+Use a pipeline specifying 'summarization' with models like distilbart for abstractive methods.
+Control summary length with parameters like min_new_tokens and max_new_tokens.
+from transformers import pipeline
+
+# Extractive summarization
+extractive_summarizer = pipeline("summarization", model="extractive-model")
+extractive_summary = extractive_summarizer("Your large text here")
+
+# Abstractive summarization
+abstractive_summarizer = pipeline("summarization", model="distilbart")
+abstractive_summary = abstractive_summarizer("Your large text here")
+Now, apply these techniques to create effective summaries!

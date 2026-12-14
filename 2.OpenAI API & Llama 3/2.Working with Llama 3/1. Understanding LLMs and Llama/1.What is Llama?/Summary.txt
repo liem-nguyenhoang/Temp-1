@@ -1,0 +1,20 @@
+In this lesson, you'll explore the capabilities of Llama 3, an open-source large language model by Meta. Llama 3 can perform tasks like summarizing reports, analyzing data, and assisting with code, all while maintaining privacy and cost efficiency.
+
+Key Points:
+
+Llama 3 runs locally, ensuring data privacy and security.
+Cost-effective as it eliminates API costs.
+Flexibility to modify the model independently.
+To use Llama 3 locally:
+
+# Install the library
+pip install llama_cpp_python
+
+# Initialize the model
+from llama_cpp import Llama
+model = Llama(model_path='path/to/model.gguf')
+
+# Generate a response
+response = model.complete(prompt="What are some ways to improve customer retention?")
+print(response['choices'][0]['text'])
+Dive into using Llama 3 for various applications!

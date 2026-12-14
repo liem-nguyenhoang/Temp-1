@@ -1,0 +1,28 @@
+In this lesson, you'll learn how to effectively manage and verify agent responses by printing both user queries and agent outputs.
+
+Define tools and queries
+Set up an agent with a pre-loaded model
+Invoke the agent and store responses
+Print user queries as "user_input" and agent responses as "agent_output"
+Verify agent functionality with follow-up questions
+Use LangChain's HumanMessage and AIMessage modules to manage conversation history
+Here's a snippet to set up message history:
+
+from langchain.core.messages import HumanMessage, AIMessage
+
+message_history = []
+
+# Add new query
+new_query = "What is the area of a rectangle with different dimensions?"
+
+# Invoke agent with history and new query
+response = agent.invoke({
+    "history": message_history,
+    "query": new_query
+})
+
+# Filter and print relevant messages
+for msg in response:
+    if isinstance(msg, (HumanMessage, AIMessage)) and msg.content.strip():
+        print(f"{msg.__class__.__name__}: {msg.content.strip()}")
+Practice building and verifying conversation flow with these steps.

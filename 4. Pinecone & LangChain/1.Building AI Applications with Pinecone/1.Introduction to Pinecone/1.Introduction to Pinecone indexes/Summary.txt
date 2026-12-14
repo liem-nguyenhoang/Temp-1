@@ -1,0 +1,18 @@
+Dive into the world of Pinecone, a leading vector database for AI applications. This lesson covers essential concepts and practical steps to get started with Pinecone's serverless indexes.
+
+Understand the role of indexes in storing and querying vectors.
+Learn the difference between serverless and pod-based indexes.
+Create and configure your Pinecone account and API key.
+Set up a serverless index using Python.
+Here's a quick code snippet to create a serverless index:
+
+import pinecone
+from pinecone import ServerlessSpec
+
+pinecone.init(api_key='YOUR_API_KEY')
+pinecone.create_index(
+    name='my_index',
+    dimension=1536,
+    spec=ServerlessSpec(provider='aws', region='us-west-1')
+)
+Now, you're ready to create your first Pinecone index!

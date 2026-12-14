@@ -1,0 +1,16 @@
+In this lesson, you'll explore how to update and delete vectors in an index to keep your data current and your applications efficient. Key points include:
+
+Updating Vectors: Use the .update() method to refresh vector values and metadata.
+Deleting Vectors: Remove vectors by ID or metadata filter using the .delete() method.
+Maintaining Data Integrity: Regular updates and deletions ensure accurate and reliable data.
+Here's a quick code example:
+
+# Update vector values
+index.update(id='record_id', vector=[new_values])
+
+# Update metadata
+index.update(id='record_id', set_metadata={'genre': 'comedy', 'rating': 5})
+
+# Delete vectors by metadata
+index.delete(filter={'genre': 'action'})
+Now, try these techniques in the exercises!

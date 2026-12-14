@@ -1,0 +1,13 @@
+In this lesson, you'll explore advanced RAG architectures using LangChain, focusing on loading and splitting code files. You'll learn how to handle Markdown and Python files, which are prevalent in software engineering and data science. Key points include:
+
+Using UnstructuredMarkdownLoader to load Markdown files.
+Integrating Python files into RAG applications with PythonLoader.
+Handling Python syntax during document splitting with RecursiveCharacterTextSplitter.
+Enhancing splitting by using .from_language() to preserve class and function structures.
+Here's a code snippet for loading a Markdown file:
+
+from langchain.document_loaders import UnstructuredMarkdownLoader
+
+loader = UnstructuredMarkdownLoader("path/to/markdown_file.md")
+document = loader.load()
+Dive in and enhance your RAG skills!

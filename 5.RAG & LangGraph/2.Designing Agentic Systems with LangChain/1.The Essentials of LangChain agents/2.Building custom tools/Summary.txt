@@ -1,0 +1,13 @@
+In this lesson, you'll learn how to create a math tool using LangChain to calculate the area of a rectangle from natural language inputs. This tool is particularly useful for real estate agencies needing to determine square footage. Key points include:
+
+Using the @tool decorator to create custom functions
+Extracting numerical inputs from natural language queries
+Calculating rectangle area by converting strings to floats
+Here's a sample function:
+
+@tool
+def rectangle_area(input_string):
+    """Calculate rectangle area given two side lengths."""
+    a, b = map(float, input_string.split())
+    return a * b
+Explore LangChain's library for more tools and build your own!

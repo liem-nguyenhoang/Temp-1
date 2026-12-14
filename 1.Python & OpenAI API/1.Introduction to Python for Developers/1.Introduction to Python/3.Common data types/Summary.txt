@@ -1,0 +1,13 @@
+In this lesson, you'll dive deeper into Python's data types and learn how to use them effectively. Here's a quick overview:
+
+Floats: Used for numbers with decimals, like 1.5. No quotation marks needed.
+Booleans: Store True or False values for yes/no information. Remember to capitalize.
+type() Function: Helps identify the data type of any variable, crucial for debugging.
+Operators: Arithmetic operators (+, -, *, /) for numbers; + and * for strings.
+Here's a quick code snippet:
+
+new_ingredient_quantity = 1.5
+is_in_stock = True
+print(type(new_ingredient_quantity))  # Output: <class 'float'>
+print(type(is_in_stock))  # Output: <class 'bool'>
+Now it's your turn to practice with these data types and operators!

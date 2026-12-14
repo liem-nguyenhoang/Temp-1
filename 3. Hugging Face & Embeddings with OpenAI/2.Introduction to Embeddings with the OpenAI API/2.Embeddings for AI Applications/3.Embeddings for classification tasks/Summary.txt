@@ -1,0 +1,21 @@
+In this lesson, you'll explore how embeddings can be used for classification tasks, specifically zero-shot classification. This involves assigning labels to items without using labeled examples. Here's what you'll learn:
+
+How to embed class labels and articles for classification
+Using cosine distances to determine the closest label
+The importance of detailed class descriptions for accurate classification
+Here's a Python snippet to get you started:
+
+# Define class descriptions
+class_descriptions = ["Technology-related news", "Scientific discoveries", "Sports events", "Business updates"]
+
+# Embed descriptions
+embedded_descriptions = [create_embeddings(desc) for desc in class_descriptions]
+
+# Embed article
+article_text = "headline and keywords combined"
+embedded_article = create_embeddings(article_text)
+
+# Calculate cosine distances and find the closest label
+closest_label_index = min(range(len(embedded_descriptions)), key=lambda i: cosine_distance(embedded_article, embedded_descriptions[i]))
+print(class_descriptions[closest_label_index])
+Now it's your turn to apply these concepts!

@@ -1,0 +1,27 @@
+This lesson dives into enhancing API calls by introducing parallel function calling, allowing multiple functions to be used in a response. This improves model communication and response generation.
+
+Key Learning Points:
+
+Understand parallel function calling for handling multiple functions.
+Learn to concatenate additional functions, like extracting timezones.
+Use append() to add functions and indexing to select responses.
+Modify 'tool_choice' for specific function selection.
+Avoid assumptions by using system messages.
+Example Code:
+
+# Define functions
+def extract_job_data():
+    # function logic here
+    pass
+
+def extract_timezone():
+    # function logic here
+    pass
+
+# Add functions to list
+functions_list.append(extract_job_data)
+functions_list.append(extract_timezone)
+
+# Trigger function calling
+tools.call(functions_list)
+Now, try the exercises to apply these concepts!

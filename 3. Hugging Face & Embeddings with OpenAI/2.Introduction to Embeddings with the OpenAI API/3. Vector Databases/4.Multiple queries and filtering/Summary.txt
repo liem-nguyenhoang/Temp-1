@@ -1,0 +1,19 @@
+In this lesson, you'll explore advanced querying techniques with Chroma, focusing on multiple queries and metadata filtering. You'll learn to recommend movies from the Netflix dataset based on user history, using embedded texts as queries.
+
+Key Points:
+
+Retrieve reference texts using collection-dot-get.
+Use multiple query texts with collection-dot-query.
+Filter results by removing reference documents.
+Utilize metadata like type and release_year for refined filtering.
+Implement logical operators for complex queries.
+Example Code:
+
+# Filter movies released after 2020
+query_filter = {
+    "$and": [
+        {"type": {"$eq": "Movie"}},
+        {"release_year": {"$gt": 2020}}
+    ]
+}
+Now, apply these techniques to enhance your recommendations!

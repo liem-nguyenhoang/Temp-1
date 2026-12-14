@@ -1,0 +1,14 @@
+Dive into text similarity using embeddings! This lesson explores how embedding models map similar texts closely in vector space, allowing us to measure semantic similarity by calculating vector distances. We'll focus on cosine distance, a metric from linear algebra, to evaluate similarity.
+
+Learn to compute cosine distance using scipy.spatial
+Use OpenAI's embedding model to compare text similarity
+Implement a custom function for embedding creation
+Here's a code snippet to get started:
+
+from scipy.spatial import distance
+import numpy as np
+
+# Example: Calculate cosine distance
+dist = distance.cosine([1, 0], [0, 1])
+print(dist)  # Output: 1.0
+Apply these concepts to find the most similar news headline to a given text.

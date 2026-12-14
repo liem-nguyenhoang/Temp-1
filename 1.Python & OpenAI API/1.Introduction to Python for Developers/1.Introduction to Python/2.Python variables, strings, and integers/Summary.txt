@@ -1,0 +1,18 @@
+In this lesson, you'll dive into the basics of variables and data types in Python, essential for any programmer. Here's what you'll learn:
+
+Variables: Store values with descriptive names to make your code readable and maintainable.
+Data Types: Understand different types like strings and integers to manage data effectively.
+String Handling: Use single or double quotes, and learn why double quotes are useful for strings with apostrophes.
+Variable Naming: Follow conventions for clarity.
+Here's a quick code example:
+
+ingredient_name = "Chef's secret seasoning"
+ingredient_quantity = 2
+
+print(ingredient_name)
+print(ingredient_quantity)
+
+# Update quantity
+ingredient_quantity = 1
+print(ingredient_quantity)
+Start building your recipe scaler with these fundamentals!

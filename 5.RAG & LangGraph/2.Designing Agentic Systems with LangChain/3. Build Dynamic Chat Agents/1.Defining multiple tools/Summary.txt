@@ -1,0 +1,18 @@
+In this lesson, you'll learn to build a chatbot that selects tools based on queries. You'll create tools for historical events and palindrome checking, integrating them into a chatbot.
+
+Key points:
+
+Develop a historical events tool using LangChain
+Create a palindrome checker with Python
+Integrate tools into a chatbot using ToolNode
+Here's a code snippet to get you started with the historical events tool:
+
+@tool_decorator(name="date_checker")
+def date_checker(date: str) -> str:
+    """Return important historical events by date."""
+    try:
+        answer = llm.invoke(date, instruction="Events must relate to the provided date")
+        return answer.content
+    except Exception:
+        return "Error retrieving historical events."
+Now, practice building your own tools!

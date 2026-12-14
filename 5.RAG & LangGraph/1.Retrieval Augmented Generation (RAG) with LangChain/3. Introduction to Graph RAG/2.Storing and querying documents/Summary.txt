@@ -1,0 +1,12 @@
+In this lesson, you'll learn how to store and query graph documents using Neo4j. We'll focus on key concepts and methods to effectively manage your graph database.
+
+Use Neo4jGraph class to connect to your local Neo4j database.
+Add graph documents with the .add_graph_documents() method.
+Enhance traceability with the include_source parameter.
+Improve query performance using the baseEntityLabel parameter.
+Understand and visualize the database schema with .get_schema.
+Here's a simple Cypher query example to find connections:
+
+MATCH (person:Person {name: "James"})-[:FRIEND]->(friend)
+RETURN friend
+Now, practice storing and querying your own graph documents!

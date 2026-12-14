@@ -1,0 +1,14 @@
+Dive into tuning Llama's responses to create tailored product descriptions. Learn to adjust quality, randomness, and length using decoding parameters.
+
+Temperature: Controls randomness. Lower values yield predictable outputs; higher values enhance creativity.
+Top-k: Limits word selection to the most probable choices. Lower values ensure predictability; higher values allow expressiveness.
+Top-p: Adjusts based on cumulative probability, influencing response variety.
+Max Tokens: Sets response length for concise or detailed outputs.
+Here's a quick code snippet to illustrate:
+
+# Example settings for a concise electric car description
+temperature = 0.2
+top_k = 1
+top_p = 0.4
+max_tokens = 20
+Experiment with these parameters to match your desired tone and style.

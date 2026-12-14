@@ -1,0 +1,11 @@
+In this lesson, you'll explore how to query vectors from an index, a crucial skill for AI applications like chatbots and search engines. Key points include:
+
+Querying involves sending a vector and retrieving similar ones.
+Use the .query() method with a vector and top_k to get results.
+Ensure vectors have the same dimensionality.
+Understand read units consumption.
+Choose the right distance metric: 'cosine', 'euclidean', or 'dotproduct'.
+Here's a simple code snippet to get you started:
+
+results = index.query(vector, top_k=5, include_values=True)
+Experiment with different metrics to see what works best for your project!

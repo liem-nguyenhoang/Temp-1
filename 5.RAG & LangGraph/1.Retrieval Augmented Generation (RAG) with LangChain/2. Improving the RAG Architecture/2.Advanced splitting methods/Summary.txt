@@ -1,0 +1,24 @@
+In this lesson, you'll enhance your document splitting skills by addressing the limitations of character text splitters.
+
+Key Points:
+
+Understand why naive character splitting can degrade RAG application quality.
+Learn the importance of splitting using tokens to respect model context windows.
+Explore TokenTextSplitter for token-based splitting with chunk_size and chunk_overlap.
+Discover semantic splitting for context-aware document processing.
+Implement semantic splitting using an embedding model from OpenAI.
+Code Example:
+
+import tiktoken
+
+# Define encoding
+encoding = tiktoken.encoding_for_model('model_name')
+
+# Split text using TokenTextSplitter
+chunks = TokenTextSplitter(chunk_size=10, chunk_overlap=2).split_text(example_string)
+
+# Check token count
+for chunk in chunks:
+    token_count = len(encoding.encode(chunk))
+    print(token_count)
+Experiment with these methods to improve your document processing!

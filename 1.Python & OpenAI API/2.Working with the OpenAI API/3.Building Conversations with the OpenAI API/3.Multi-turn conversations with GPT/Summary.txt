@@ -1,0 +1,16 @@
+Dive into the world of chat models by learning to create multi-turn conversations. This lesson focuses on building a dynamic conversation between a user and an assistant, similar to AI chatbots like ChatGPT. Here's what you'll explore:
+
+Constructing a conversation history to maintain context
+Implementing a mechanism to store and reuse messages
+Coding in Python to manage conversation flow
+Here's a simple code snippet to get started:
+
+messages = [{"role": "system", "content": "You are a helpful assistant."}]
+user_qs = ["Why is Python popular?", "Can you summarize that?"]
+
+for question in user_qs:
+    messages.append({"role": "user", "content": question})
+    response = model_api_call(messages)
+    messages.append({"role": "assistant", "content": response})
+    print(f"User: {question}\nAssistant: {response}\n")
+This lesson equips you with the foundational skills to develop your own AI-driven conversations.

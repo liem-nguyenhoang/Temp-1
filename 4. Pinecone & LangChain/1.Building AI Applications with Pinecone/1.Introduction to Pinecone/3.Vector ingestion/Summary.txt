@@ -1,0 +1,11 @@
+In this lesson, you'll learn how to ingest vectors into an index using Pinecone. Here's what you'll cover:
+
+Understand the structure required for vectors, including unique IDs and vector values.
+Ensure vectors have the correct dimensionality (1536) using list comprehension and the all() function.
+Use the .upsert() method to insert or update vectors in the index.
+Verify successful ingestion with .describe_index_stats().
+Learn about metadata and how it enhances data querying.
+Here's a quick code snippet to check vector dimensionality:
+
+vectors = [{'id': '1', 'values': [0.1, 0.2, ...], 'metadata': {...}}, ...]
+is_correct_dimension = all(len(v['values']) == 1536 for v in vectors)

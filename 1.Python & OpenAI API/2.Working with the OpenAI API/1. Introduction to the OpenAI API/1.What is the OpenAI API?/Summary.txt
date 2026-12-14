@@ -1,0 +1,19 @@
+In this lesson, you'll explore the capabilities of the OpenAI API and how it can be used to integrate AI into various applications. Key points include:
+
+Understanding what an API is and how it functions as a bridge between software applications.
+Learning how to interact with OpenAI models using Python.
+Exploring real-world applications of AI models, like ChatGPT.
+Here's a simple example of making a request to the OpenAI API using Python:
+
+import openai
+
+openai.api_key = 'your-api-key'
+
+response = openai.Completion.create(
+  engine="text-davinci-003",
+  prompt="Explain the concept of an API.",
+  max_tokens=50
+)
+
+print(response.choices[0].text.strip())
+Now, it's time to test your understanding with the exercises!

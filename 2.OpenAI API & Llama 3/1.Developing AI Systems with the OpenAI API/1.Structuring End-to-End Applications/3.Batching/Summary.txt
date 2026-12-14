@@ -1,0 +1,17 @@
+In this lesson, you'll explore how to handle rate limit errors effectively when working with APIs. Understanding and managing these limits is crucial to optimize request flow and prevent failures.
+
+Key Points:
+
+Rate limits are like traffic rules for data flow in APIs.
+Errors can occur due to excessive requests or too many tokens.
+Solutions include pausing between requests, batching, and retrying with decorators.
+Use Python's Tenacity library for retry decorators and exponential backoff.
+Example Code:
+
+from tenacity import retry, wait_random_exponential, stop_after_attempt
+
+@retry(wait=wait_random_exponential(min=1, max=60), stop=stop_after_attempt(5))
+def get_response():
+    # API request logic here
+    return response
+Reduce tokens using the tiktoken library to stay within model limits.

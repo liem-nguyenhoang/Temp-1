@@ -1,0 +1,10 @@
+Dive into the world of Python, a versatile language used in apps like Facebook and Spotify. This lesson introduces you to Python's clear syntax and its vibrant community. You'll learn to:
+
+Write and run Python scripts
+Use the print function to display code results
+Document your code with comments
+We'll begin with a simple yet powerful tool: the print function. It helps you check your code's output and debug.
+
+# This is a comment explaining the code below
+print("Hello, Python!")
+Prepare to build a recipe scaler, turning recipes into shopping lists, while mastering variables, data types, and control flow.

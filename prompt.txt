@@ -1,0 +1,1 @@
+review, analysis và tổng hợp toàn bộ kiến thức trong folder 1.Python & OpenAI API để chuẩn bị cho buổi interview với ai engineer, export toàn bộ nội dung kiến thức cốt lỗi ra file markdown 1.Python & OpenAI API/output.md

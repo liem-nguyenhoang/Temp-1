@@ -1,0 +1,14 @@
+In this lesson, you'll dive into the assistant role in chat systems. You'll learn how to effectively use assistant messages to guide model responses through examples. Key points include:
+
+Chat messages are structured as lists of dictionaries for system, user, and assistant roles.
+Assistant messages are crucial for providing examples, enhancing the model's output.
+Shot-prompting with examples helps steer responses.
+Experiment with example placement: system message, user-assistant pairs, or user message.
+Here's a code snippet to illustrate:
+
+messages = [
+    {"role": "system", "content": "Provide Python programming help."},
+    {"role": "user", "content": "How do I reverse a list in Python?"},
+    {"role": "assistant", "content": "You can use the reverse() method or slicing."}
+]
+Explore these concepts to refine your chatbot's performance!

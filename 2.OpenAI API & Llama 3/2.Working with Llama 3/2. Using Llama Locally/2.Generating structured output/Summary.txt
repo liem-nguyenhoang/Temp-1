@@ -1,0 +1,14 @@
+In this lesson, you'll learn how to structure responses compatible with JSON, crucial for automated data processing. Imagine you're at a food analytics company needing structured insights for dashboards. Here's how to achieve that:
+
+Use Llama to generate structured JSON data.
+Set 'response_format' to 'json_object' for JSON responses.
+Define Llama's role as a market analyst in the system role.
+Use create_chat_completion() with a messages list for structured output.
+Control JSON format with a schema specifying data types.
+Example code snippet:
+
+messages = [
+    {"role": "system", "content": "You are a food industry market analyst."},
+    {"role": "user", "content": "Provide structured data on top-selling beverages."}
+]
+response = create_chat_completion(messages, response_format='json_object')

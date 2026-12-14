@@ -1,0 +1,12 @@
+Dive into using Hugging Face models for inference. You have two main options: running models on your local hardware or using an inference provider via Hugging Face's API. Here's what you need to know:
+
+Local Inference: Utilize the Hugging Face Transformers library. Import the pipeline class, specify your task and model, and execute. Example: Use GPT-2 for text generation.
+
+from transformers import pipeline
+generator = pipeline('text-generation', model='gpt2')
+result = generator("What if AI", max_length=10, num_return_sequences=2)
+for text in result:
+    print(text['generated_text'])
+Inference Providers: Access high-performance machines remotely. Configure an inference client with your provider and API key. This method is efficient for large models, saving your local resources.
+
+Start experimenting with these methods to enhance your model inferencing skills!

@@ -1,0 +1,13 @@
+This lesson dives into guiding Llama's responses for specific tasks. You'll learn how to refine prompts and use techniques like zero-shot and few-shot prompting to get precise outputs.
+
+Key Points:
+
+Craft clear, specific prompts with keywords and action words
+Use zero-shot prompting for simple tasks
+Implement few-shot prompting with examples for structured responses
+Apply stop words to limit unnecessary text
+Example Code:
+
+prompt = "Summarize recent mergers in the airline industry."
+response = llama.generate(prompt, stop='Q:')
+By the end, you'll be equipped to create effective prompts for Llama, ensuring responses are aligned with your needs.

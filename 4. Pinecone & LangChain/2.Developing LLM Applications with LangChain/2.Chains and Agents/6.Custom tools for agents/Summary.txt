@@ -1,0 +1,14 @@
+In this lesson, we dive into creating custom tools for agents in LangChain. You'll learn how to format tools correctly and integrate them with agents. Key points include:
+
+Tools need a name, description, and return_direct parameter.
+Use the @tool decorator to format Python functions as tools.
+The function's name and docstring serve as the tool's name and description.
+Implement a ReAct agent to utilize your custom tool.
+Here's an example of a tool function:
+
+@tool
+def financial_report(company_name, revenue, expenses):
+    """Generate a financial report for a company."""
+    net_income = revenue - expenses
+    return f"Company: {company_name}, Net Income: {net_income}"
+Now, apply these concepts to create your own tools!

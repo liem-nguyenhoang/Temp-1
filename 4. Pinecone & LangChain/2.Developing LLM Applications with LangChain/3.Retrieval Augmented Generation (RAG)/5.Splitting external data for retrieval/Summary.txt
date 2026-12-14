@@ -1,0 +1,15 @@
+In this lesson, you'll explore how to effectively parse and split documents into manageable chunks. This is crucial for working within an LLM's context window. Key points include:
+
+Document Splitting: Breaks documents into smaller parts, or chunks.
+Chunk Overlap: Helps retain context across chunks.
+Splitting Methods:
+CharacterTextSplitter: Uses a single separator.
+RecursiveCharacterTextSplitter: Utilizes multiple separators for more flexibility.
+Here's a code snippet to illustrate:
+
+from text_splitter import CharacterTextSplitter
+
+splitter = CharacterTextSplitter(separator=' ', chunk_size=24, chunk_overlap=3)
+chunks = splitter.split_text("Elbert Hubbard's quote...")
+print(chunks)
+Experiment with different strategies to find the best fit for your needs.

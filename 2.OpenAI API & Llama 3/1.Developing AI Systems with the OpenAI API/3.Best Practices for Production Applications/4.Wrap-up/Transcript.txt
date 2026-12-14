@@ -1,0 +1,28 @@
+1. Wrap-up
+00:00 - 00:03
+Well done reaching the end of the course!
+
+
+2. Wrap-up
+00:03 - 00:06
+Let's briefly review what you've learned.
+
+
+3. Chapter 1: Structuring End-to-End Applications
+00:06 - 00:18
+In the first chapter, you've learned to structure OpenAI API responses in a production-ready format, manage errors, and ensure your applications are robust by handling rate limits.
+
+
+4. Chapter 2: Function Calling
+00:18 - 00:28
+In chapter 2, you've focused on the inner workings of function calling, learned to define parameters, extract structured data, and handle multiple functions.
+
+
+5. Chapter 3: Best practices for Production Applications
+00:28 - 00:44
+In chapter 3, you familiarized yourself with best practices for production applications. You've learned to moderate content with precision, validate model behavior for consistency, and implement safety measures for secure API usage.
+
+
+6. Congratulations!
+00:44 - 01:03
+Thank you for the time that you have dedicated to this course. I hope you've enjoyed it and that you're now looking forward to creating efficient and robust AI-powered applications! It has been a pleasure to work with you and I wish you the best of luck on your learning journey.

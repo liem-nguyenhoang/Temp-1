@@ -1,0 +1,19 @@
+In this lesson, you'll learn how to optimize upsertion to Pinecone indexes by managing API request limits through batching and parallel processing.
+
+Understand Pinecone's rate and size limits for upsertion
+Implement batching to manage large vector lists
+Use the chunks() function to split vectors into smaller batches
+Perform sequential batched upsertion
+Speed up with parallel batching using pool_threads and async_req
+Here's a code snippet to create chunks:
+
+from itertools import islice
+
+def chunks(iterable, batch_size=100):
+    iterator = iter(iterable)
+    while True:
+        chunk = tuple(islice(iterator, batch_size))
+        if not chunk:
+            break
+        yield chunk
+Explore these strategies to enhance your Pinecone index performance!

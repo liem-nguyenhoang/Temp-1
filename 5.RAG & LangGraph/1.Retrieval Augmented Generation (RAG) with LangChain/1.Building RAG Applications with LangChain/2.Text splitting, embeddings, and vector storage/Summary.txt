@@ -1,0 +1,10 @@
+In this lesson, you'll learn how to efficiently split documents for retrieval and integrate them into model prompts. Here's what you'll cover:
+
+Chunking: Break documents into manageable pieces using CharacterTextSplitter and RecursiveCharacterTextSplitter.
+Parameters: Use chunk_size and chunk_overlap to balance context and retrieval speed.
+Embedding: Convert text into numerical vectors to capture meaning.
+Vector Stores: Store and retrieve vectors using a database like Chroma.
+# Example of using RecursiveCharacterTextSplitter
+splitter = RecursiveCharacterTextSplitter(separators=['\n\n', '. ', ' '], chunk_size=100)
+chunks = splitter.split_text(your_text)
+By the end, you'll be ready to split, embed, and store documents effectively.

@@ -1,0 +1,19 @@
+In this lesson, you'll learn to test a chatbot's ability to handle queries using different tools. Key points include:
+
+Importing AIMessage and HumanMessage from langchain_core.messages
+Creating a multi_tool_output function to manage queries
+Streaming messages with app.stream() for real-time output
+Handling queries like checking palindromes and historical events
+Modifying functions for follow-up questions and multiple tools
+Here's a sample code snippet:
+
+from langchain_core.messages import AIMessage, HumanMessage
+
+def multi_tool_output(query):
+    inputs = {"content": HumanMessage(query)}
+    for msg in app.stream(inputs, config={"session": 1}, stream_mode="messages"):
+        if not isinstance(msg.content, HumanMessage):
+            print(msg.content, end='', flush=True)
+
+queries = ["Is 'Stella won no wallets' a palindrome?", "What happened on April 12th, 1955?"]
+Now, try practicing with multiple tool conversations!

@@ -1,0 +1,15 @@
+Dive into the world of vector databases and learn how they can efficiently handle large datasets. This lesson covers:
+
+Storing and querying vectors with vector databases
+Differences between SQL and NoSQL databases
+NoSQL architectures: key:value, document, and graph
+Managing vs. self-managing database solutions
+Open-source vs. commercial options
+Code snippet to embed and store a document:
+
+from chromadb import Client
+
+client = Client()
+embedding = client.embed("Your document text here")
+client.store(embedding)
+Explore how vector databases streamline similarity calculations and enhance application performance.

@@ -1,0 +1,17 @@
+Dive into the world of LangChain, a powerful tool for integrating AI and LLMs into applications. This lesson focuses on building a customer support chatbot using LangChain. Key learning points include:
+
+Understanding LangChain's ecosystem, including LangSmith and LangGraph
+Integrating various AI models and databases
+Creating a modular chatbot with LLMs for product info and troubleshooting
+Using the ChatOpenAI class for OpenAI models
+Exploring Hugging Face models with HuggingFacePipeline
+Here's a quick code snippet to define a model using LangChain:
+
+from langchain_openai import ChatOpenAI
+
+# Define the model
+model = ChatOpenAI(api_key="your_api_key")
+
+# Prompt the model
+response = model.invoke("Your prompt here")
+Get ready to prompt LLMs effectively!

@@ -1,0 +1,22 @@
+In this lesson, you'll learn how to create a retrieval chain to integrate external data with a Language Learning Model (LLM) using LangChain Expression Language (LCEL). This approach is crucial for building modular and reusable pipelines in RAG systems.
+
+Key points:
+
+Use RunnablePassthrough to insert questions into the chain
+Retrieve relevant documents from a vector store
+Create a prompt template with context and question placeholders
+Define an OpenAI chat model for response generation
+Here's a simple code snippet to get you started:
+
+retriever = vector_store.as_retriever(search_type="similarity", k=2)
+prompt_template = ChatPromptTemplate("{context} {question}")
+chain = (
+    RunnablePassthrough()
+    .assign("question")
+    .retrieve(retriever)
+    .assign("context")
+    .pipe(prompt_template)
+    .to(model)
+    .parse_as_string()
+)
+Now, try building your own retrieval chain!

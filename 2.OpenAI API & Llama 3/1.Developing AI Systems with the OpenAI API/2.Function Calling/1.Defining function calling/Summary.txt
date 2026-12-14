@@ -1,0 +1,14 @@
+In this lesson, you'll explore OpenAI's function calling feature, a powerful tool for enhancing API capabilities.
+
+Understand how tools can define structured outputs for precise API responses.
+Learn to create functions that interpret natural language commands for applications like smart home devices.
+Discover how function calling ensures consistent outputs by using user-defined functions.
+Explore examples like e-commerce chatbots and weather APIs to see function calling in action.
+Here's a simple code snippet to illustrate:
+
+def control_smart_light(command):
+    # Process the command with OpenAI API
+    response = openai_api_call(command)
+    # Interpret and execute the response
+    execute_light_command(response)
+Dive into the exercises to reinforce these concepts!

@@ -1,0 +1,9 @@
+In this lesson, you'll explore techniques to enhance Graph RAG architecture, focusing on improving user query to Cypher query translation. Key points include:
+
+Filtering the Graph: Use the exclude_types argument in .from_llm() to exclude certain node types, like those with the Concept property, to refine search space.
+Validating Cypher Queries: Utilize validate_cypher in GraphCypherQAChain to ensure queries align with the graph schema and correct relationship directions.
+Few-Shot Prompting: Provide examples of user questions and Cypher queries to improve model accuracy.
+Here's a code snippet for filtering:
+
+from_llm(exclude_types=["Concept"])
+Apply these techniques to optimize your Graph RAG systems!

@@ -1,0 +1,10 @@
+In this lesson, you'll learn how to build a semantic search application using Chroma, a vector database. Here's what you'll cover:
+
+Retrieve your collection with client.get_collection().
+Ensure the same embedding function is used when retrieving.
+Query the collection with collection.query, using a list for query_texts.
+Understand the returned dictionary format: ids, documents, metadatas, and distances.
+Update items with collection.update() or use upsert for adding/updating.
+Delete items with collection.delete() or reset the database with client.reset().
+# Example to query a collection
+results = collection.query(query_texts=["your query"], n_results=5)

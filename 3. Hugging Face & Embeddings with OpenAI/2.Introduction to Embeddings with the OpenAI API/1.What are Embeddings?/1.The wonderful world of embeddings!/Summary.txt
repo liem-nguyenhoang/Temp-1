@@ -1,0 +1,24 @@
+In this lesson, you'll explore embeddings, a key concept in NLP that transforms text into numerical form for analysis. You'll understand how embeddings map text into a vector space, allowing similar words to be closer together, capturing semantic meaning.
+
+Key Points:
+
+Embeddings map text into a multi-dimensional vector space.
+They enable semantic search engines and sophisticated recommendation systems.
+Useful in classification tasks like sentiment analysis and categorization.
+Here's a snippet to get started with OpenAI embeddings:
+
+import openai
+
+# Initialize OpenAI client
+client = openai.Client(api_key='your_api_key')
+
+# Create embedding request
+response = client.embeddings.create(
+    model='text-embedding-model',
+    input='Which way is it to the supermarket'
+)
+
+# Convert response to dictionary and print
+embedding_dict = response.model_dump()
+print(embedding_dict['data'])
+Explore how embeddings enhance understanding and application of text data.

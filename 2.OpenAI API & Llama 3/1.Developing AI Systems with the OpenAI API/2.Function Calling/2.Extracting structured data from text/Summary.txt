@@ -1,0 +1,18 @@
+In this lesson, you'll explore how to use function calling to extract structured data from unstructured text, such as job descriptions. Here's a breakdown of the key points:
+
+Learn to define a function using the 'tools' parameter in the chat completions endpoint.
+Understand how to specify the function type, name, description, and parameters.
+Discover how to format the parameters dictionary to create a JSON schema.
+Observe how API responses change with function calling.
+tools = [{
+    "type": "function",
+    "function": {
+        "name": "extract_job_info",
+        "description": "Extracts job title and location from text",
+        "parameters": {
+            "job": {"type": "string", "description": "Job title"},
+            "location": {"type": "string", "description": "Office location"}
+        }
+    }
+}]
+This approach helps automate data extraction, enhancing your application's efficiency.

@@ -1,0 +1,16 @@
+In this lesson, you'll explore how to test your chatbot's graph using LangGraph to process steps in real-time. Key points include:
+
+Streaming events to track chatbot progress
+Defining stream_graph_updates() to handle user queries
+Using the .stream() method for real-time responses
+Testing with a query about Mary Shelley using only the LLM
+Viewing response metadata for model details
+Visualizing graph structure with IPython.display
+Here's a code snippet to get started:
+
+def stream_graph_updates(user_input):
+    graph.stream(messages={"user": user_input})
+    for event in graph:
+        print(event.values()["messages"])
+
+stream_graph_updates('Who is Mary Shelley?')

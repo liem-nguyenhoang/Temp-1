@@ -1,0 +1,69 @@
+1. Advanced splitting methods
+00:00 - 00:03
+Now let's level-up our document splitting!
+
+
+2. Limitations of our current splitting strategies
+00:03 - 00:58
+Our current approach for splitting documents with character text splitters has a few limitations. These splits are effectively "naive" because they are executed without considering the context of the surrounding text. This means related information will potentially be stored and processed separately, which will lower the quality of our RAG application. Splits are also made using characters rather than tokens. Recall that the language models we're using, break text into tokens, or smaller units of text, for processing. If we split documents using characters rather than tokens, we risk retrieving chunks and creating a retrieval prompt that exceeds the maximum amount of text the model can process at once, also called the model context window. We'll introduce methods to make our splitter more aware of the document's context and enable splitting with tokens.
+
+
+3. Splitting on tokens
+00:58 - 01:08
+When we use a character text splitter with a chunk_size and chunk_overlap, we get chunks containing groups of characters that satisfy the chunking parameters.
+
+
+4. Splitting on tokens
+01:08 - 01:22
+When we split on tokens, the chunk_size and chunk_overlap refer to the number of tokens in the chunk, rather than characters, so a chunk_size of five means we can have a maximum of five tokens in the chunk.
+
+
+5. Splitting on tokens
+01:22 - 01:31
+Here, there are five tokens in the first chunk, each colored differently, four in the second chunk, and a two-chunk overlap.
+
+
+6. Splitting on tokens
+01:31 - 02:04
+The TokenTextSplitter can be used to perform token splitting. It requires the name of the encoding to use, which is the encoding used by the large language model and can be retrieved using the tiktoken.encoding_for_model() method, and extracting the name with the .name attribute. Remember, the chunk_size and chunk_overlap now represent tokens rather than characters. We'll use the .split_text() method to split the example_string and view the chunks.
+
+
+7. Splitting on tokens
+02:04 - 02:10
+This looks good, but were we able to keep to the chunk_size of 10 tokens? Let's check!
+
+
+8. Splitting on tokens
+02:10 - 02:39
+We can loop through our chunks, encoding them into tokens with encoding.encode(), and calculating the number of tokens with len(). The first chunk contains 10 tokens, the second chunk has 6, and there is an overlap of two tokens ("fleece was"), so everything worked as expected! Let's now learn about a splitting strategy to split in a more context-aware way: semantic splitting.
+
+
+9. Semantic splitting
+02:39 - 02:41
+Take this block of text for example.
+
+
+10. Semantic splitting
+02:41 - 02:48
+A character or token text splitter will split naively, which results in lost context.
+
+
+11. Semantic splitting
+02:48 - 02:59
+A semantic splitter will detect shifts in semantic meaning and perform the splits in those locations; in this example, when the discussion shifts from RAG to dogs.
+
+
+12. Semantic splitting
+02:59 - 03:29
+To perform semantic splitting, we'll need an embedding model to generate text embeddings to determine the shift in topic. We'll use a model from OpenAI. We instantiate the semantic splitting class, passing the embedding model. We pass two additional parameters: breakpoint_threshold_type, which sets the metric at which embeddings are compared, and breakpoint_threshold_amount, which sets the metric's threshold at which to perform the split.
+
+1 https://api.python.langchain.com/en/latest/text_splitter/langchain_experimental.text_splitter. SemanticChunker.html
+
+13. Semantic splitting
+03:29 - 03:47
+Like other splitters, we use the .split_documents() method to apply the splitter, in this case, to an academic paper. The semantic splitter reached the threshold of 0.8 and performed the splits; for the first chunk, splitting after the first two sentences of the abstract.
+
+
+14. Let's practice!
+03:47 - 03:53
+Time to experiment with these new splitting methods!

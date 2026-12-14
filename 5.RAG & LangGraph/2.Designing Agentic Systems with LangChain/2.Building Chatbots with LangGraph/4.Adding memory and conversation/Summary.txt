@@ -1,0 +1,21 @@
+In this lesson, you'll explore how to enhance a chatbot with tool usage and memory capabilities. Here's what you'll learn:
+
+Test the chatbot's ability to use the Wikipedia tool for responses.
+Implement a graph display function to visualize conversation outcomes.
+Set up a streaming function to verify tool calls.
+Add memory to the chatbot using MemorySaver, enabling it to maintain conversation context.
+Compile the graph with memory to retain message history.
+Stream events and extract responses for continuous conversation.
+# Import MemorySaver for memory storage
+from langgraph.checkpoint.memory import MemorySaver
+
+# Create MemorySaver instance
+memory = MemorySaver()
+
+# Compile graph with memory
+graph_builder.compile(checkpoint=memory)
+
+# Stream events with context
+for event in graph.stream(user_input, config):
+    print(event['agent_response'])
+By the end, you'll have a chatbot that not only uses tools effectively but also remembers past interactions for more coherent conversations.

@@ -1,0 +1,63 @@
+1. Updating and deleting vectors
+00:00 - 00:09
+You're doing amazing! Keep it up! In this video, we'll discuss updating and deleting vectors from our index.
+
+
+2. Keeping things fresh...
+00:09 - 01:19
+Updating and deleting vectors ensures that our data remains current. In dynamic environments, data evolves rapidly, and being able to continuously integrate new values and metadata into indexes keeps our applications relevant and accurate. Tidying up our database also helps optimize performance. As our indexes grow, unused or outdated vectors can clutter our storage and slow down query processing. By removing redundant data, we streamline our operations, leading to faster responses and better resource utilization. Finally, updating and deleting vectors is essential for maintaining data integrity. Inaccurate or outdated information can compromise the reliability of our AI system. By proactively managing our vectors, we uphold the integrity of our data and the trustworthiness of our applications. Good data practices aren't only relevant to applications using vector databases, but any application that relies on data.
+
+
+3. Updating vector values
+01:19 - 01:39
+Let's fetch a record from our database. We can see that the first vector value starts -0.0131, and that it has associated metadata: genre is action and year is 2023. Let's update this record to update its vector values.
+
+
+4. Updating vector values
+01:39 - 01:58
+First, we call the .update() method on the index, specifying the ID of the record we wish to update, and a list of new vector values. Similar to when we ingest vectors, we need to ensure that this list is the same length as the index's dimensionality.
+
+1 https://docs.pinecone.io/docs/update-data
+
+5. Updating vector values
+01:58 - 02:05
+Fetching the vector again, we can now see that the vector values have been updated.
+
+
+6. Updating vector metadata
+02:05 - 02:27
+Now to update the metadata. We'll still use the .update() method, but this time, specify the set_metadata argument. Specifically, we changed the genre from action to comedy, kept the year information as it is, as we didn't mention it in the update, and added new metadata called 'rating' with a value of 5.
+
+1 https://docs.pinecone.io/docs/update-data
+
+7. Updating vector metadata
+02:27 - 02:35
+And there's our updated metadata! Notice also that this didn't update the vector values, only the metadata.
+
+
+8. Updating values and metadata
+02:35 - 02:44
+Finally, we can update both the values and the metadata of a vector at the same time by combining the two arguments.
+
+1 https://docs.pinecone.io/docs/update-data
+
+9. Deleting vectors
+02:44 - 02:54
+Now, let's shift our focus to deleting vectors. We can delete vectors by-ID using the .delete() method.
+
+1 https://docs.pinecone.io/docs/delete-data
+
+10. Deleting vectors by-metadata
+02:54 - 03:08
+We can also delete vector using a metadata filter. Here, we delete vectors with the 'genre' metadata equal to 'action' - another reason to store and maintain accurate metadata!
+
+
+11. Deleting vectors within a namespace
+03:08 - 03:22
+Finally, we can delete all records from a namespace using the delete_all and namespace arguments. Emptying a namespace also removes the namespace itself, so use delete_all with caution.
+
+1 https://docs.pinecone.io/docs/delete-data
+
+12. Let's practice!
+03:22 - 03:27
+Head on over to the exercises to give these a go!

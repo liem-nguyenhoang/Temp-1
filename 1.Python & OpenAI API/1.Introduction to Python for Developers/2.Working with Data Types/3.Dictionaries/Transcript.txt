@@ -1,0 +1,105 @@
+1. Dictionaries
+00:00 - 00:08
+We've used lists to store multiple values, but what if we need to show a relationship between them?
+
+
+2. Ingredients list
+00:08 - 00:24
+Our ingredients list holds names, but it doesn't link them to quantities. There's no clear way to show that "pasta" requires 500 grams. We need a data structure that stores paired information: dictionaries.
+
+
+3. Dictionary
+00:24 - 00:40
+In Python, a dictionary is a data structure consisting of key-value pairs. Like a real dictionary, we can look up a word, which would be a key, and get its associated definition or value.
+
+1 https://unsplash.com/@sandym10
+
+4. Why use dictionaries?
+00:40 - 01:07
+Dictionaries are fundamental in Python development because they let us structure related data efficiently. For example, we can use them to store user profile data with keys like username, email, and preferences, or to map IP addresses to locations for analytics. For our recipe scaler, we'll use them to link ingredient names to their quantities.
+
+1 User image by Bilobaba Vladimir, Aviavlad; https://unsplash.com/@jjying
+
+5. Creating a dictionary
+01:07 - 01:14
+To create a dictionary we name our variable and use an equals sign, as usual.
+
+
+6. Creating a dictionary
+01:14 - 01:20
+Instead of the square brackets we used to make a list, we use curly brackets.
+
+
+7. Creating a dictionary
+01:20 - 01:28
+Inside, we provide our first key as a string. In this case, the first ingredient name.
+
+
+8. Creating a dictionary
+01:28 - 01:33
+To associate a value with the key we follow this with a colon,
+
+
+9. Creating a dictionary
+01:33 - 01:41
+after which we enter the associated value, the quantity. This syntax makes a key-value pair.
+
+
+10. Creating a dictionary
+01:41 - 01:44
+To add more pairs, we add a comma,
+
+
+11. Creating a dictionary
+01:44 - 01:49
+then provide more keys and values using the same syntax,
+
+
+12. Creating a dictionary
+01:49 - 01:52
+and so on to complete the dictionary,
+
+
+13. Creating a dictionary
+01:52 - 01:55
+finishing with a closing curly bracket.
+
+
+14. Accessing a value based on the key
+01:55 - 02:19
+A dictionary consists of key-value pairs whose order remains unchanged once set. We can access a value by subsetting with its key. For example, to find the quantity of a specific ingredient, we use square brackets with the key name instead of an index. The output shows the ingredient's quantity.
+
+
+15. Accessing all values
+02:19 - 02:30
+To get all values in a dictionary, we can use the dictionary's .values() method, which returns only the values without their associated keys.
+
+
+16. Accessing all keys
+02:30 - 02:37
+Alternatively, we can use the .keys() method to retrieve all keys in a dictionary.
+
+
+17. Viewing an entire dictionary
+02:37 - 03:02
+To view the entire dictionary, we can print it. With the .items() method, we can return a list of all key-value pairs, where each key-value pair is shown as comma separated values inside parentheses. Values in parentheses are known as a tuple, a data structure we'll cover next.
+
+
+18. Adding a key-value pair
+03:02 - 03:24
+To update a dictionary with a new key-value pair, we use our typical assignment syntax with the variable name and an equals sign. However, as we are creating new information in an existing dictionary, we use square brackets to subset, providing the new key name, in this case, another ingredient.
+
+
+19. Updating a value
+03:24 - 03:37
+The same syntax can be used to update the value associated with an existing key. To change the quantity of an ingredient, we can assign it a new value like so.
+
+
+20. Duplicate keys
+03:37 - 03:58
+Note that dictionaries do not accept duplicate keys. If we have two identical keys, like here with garlic, then the most recent value will be the one assigned. This is important to remember when debugging, as duplicate keys won't cause an error but will silently overwrite earlier values.
+
+
+21. Let's practice!
+03:58 - 04:03
+Let's build some dictionaries!

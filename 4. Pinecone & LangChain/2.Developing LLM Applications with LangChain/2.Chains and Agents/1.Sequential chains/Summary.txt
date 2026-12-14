@@ -1,0 +1,21 @@
+Dive into sequential chains with this lesson, focusing on solving problems that require multiple user inputs. You'll learn how to build a chatbot for creating a travel itinerary using LCEL chains.
+
+Key Learning Points:
+
+Understand sequential problems and their solutions
+Learn to use LCEL chains for multiple user inputs
+Create prompt templates for generating travel suggestions and itineraries
+Code Example:
+
+# Define destination prompt template
+destination_prompt = {"destination": "Rome"}
+
+# First chain: Generate activity suggestions
+activities = LLM.pipe(destination_prompt).parse_to_string()
+
+# Second chain: Create itinerary from suggestions
+itinerary = LLM.pipe({"activities": activities}).parse_to_string()
+
+# Output: Itinerary for one day in Rome
+print(itinerary)
+Explore how to pass outputs between chains and generate a one-day itinerary for Rome, including top sights like the Colosseum and Vatican City.

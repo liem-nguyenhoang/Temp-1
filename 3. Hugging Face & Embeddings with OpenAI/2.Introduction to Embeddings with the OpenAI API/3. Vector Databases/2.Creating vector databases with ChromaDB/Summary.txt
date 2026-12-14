@@ -1,0 +1,15 @@
+Dive into ChromaDB and explore its local mode for development and prototyping. This lesson guides you through setting up a persistent client, creating collections, and adding embeddings.
+
+Understand Chroma's local mode
+Create and manage collections
+Add and retrieve embeddings
+Calculate token costs with OpenAI's tiktoken
+Here's a snippet to calculate token costs:
+
+from tiktoken import encoding_for_model
+
+encoder = encoding_for_model('embedding_model')
+total_tokens = sum(len(encoder.encode(text)) for text in documents)
+cost = (total_tokens * cost_per_1k_tokens) / 1000
+print(f"Total cost: {cost}")
+Prepare to insert a dataset of Netflix titles and calculate embedding costs efficiently.

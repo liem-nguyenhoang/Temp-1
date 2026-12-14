@@ -1,0 +1,15 @@
+Dive into the world of semantic search and learn how to implement it using Python and the OpenAI API. This lesson covers:
+
+Semantic search basics: embedding queries and texts, computing cosine distances, and extracting results.
+Creating formatted strings with F-strings to combine article features.
+Using list comprehensions to apply functions across data.
+Embedding text and finding the closest matches with cosine distance.
+Here's a snippet to create article text:
+
+def create_article_text(article):
+    return f"""{article['headline']} - {article['topic']}:
+    Keywords: {', '.join(article['keywords'])}"""
+
+# Example usage
+formatted_text = create_article_text(article)
+Now, apply these concepts to perform semantic searches and explore the power of embeddings!

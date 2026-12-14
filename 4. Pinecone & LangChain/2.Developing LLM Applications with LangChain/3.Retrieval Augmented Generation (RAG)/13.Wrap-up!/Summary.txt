@@ -1,0 +1,12 @@
+In this lesson, we reviewed the essential components of LangChain. You'll explore models, prompts, chains, agents, and document retrievers. We discussed using models from Hugging Face and OpenAI and how to integrate external data into LLMs. Here's a quick recap:
+
+Combine models, prompts, and agents with LCEL chains
+Utilize the LangChain Hub for a vast catalog of prompts
+Explore LangChain Templates for common use cases
+Learn about LangSmith, LangServe, and LangGraph for troubleshooting, deploying, and creating knowledge graphs
+# Example of combining models and prompts
+from langchain import LCELChain
+
+chain = LCELChain(models=[model1, model2], prompts=[prompt1, prompt2])
+result = chain.run(input_data)
+Keep exploring the LangChain ecosystem!

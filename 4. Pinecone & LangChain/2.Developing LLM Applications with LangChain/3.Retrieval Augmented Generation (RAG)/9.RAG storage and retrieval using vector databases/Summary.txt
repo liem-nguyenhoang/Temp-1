@@ -1,0 +1,16 @@
+In this lesson, you'll learn how to store and retrieve documents using vector databases, completing the RAG workflow. Key points include:
+
+Document Embedding: Convert text into vectors to capture semantic meaning.
+Vector Database: Store and retrieve documents efficiently. We'll use ChromaDB for its lightweight nature.
+Embedding Model: Use OpenAIEmbeddings to embed documents.
+Database Integration: Convert the database into a retriever for similarity searches.
+Here's a code snippet to create a Chroma database:
+
+from langchain import Chroma
+from langchain.embeddings import OpenAIEmbeddings
+
+embeddings = OpenAIEmbeddings(openai_api_key="your_api_key")
+chroma_db = Chroma.from_documents(documents, embeddings)
+chroma_db.persist(persist_directory="path_to_save")
+retriever = chroma_db.as_retriever()
+Explore how to integrate this with LangChain components to enhance your document retrieval process.

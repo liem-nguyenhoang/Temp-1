@@ -1,0 +1,19 @@
+This lesson introduces you to Hugging Face, a platform for accessing and collaborating on AI models, datasets, and applications. You'll learn to navigate the Hugging Face Hub and use Python libraries for natural language tasks.
+
+Key Points:
+
+Explore and use models and datasets on the Hugging Face Hub
+Perform tasks like summarization, classification, and question-answering
+Understand model cards for selecting suitable models
+Use the transformers library for model inference and training
+Example Code:
+
+from transformers import pipeline
+
+# Load a text generation model
+generator = pipeline('text-generation', model='gpt2')
+
+# Generate text
+result = generator("Once upon a time", max_length=50)
+print(result)
+This course is part of a series covering advanced Hugging Face topics.

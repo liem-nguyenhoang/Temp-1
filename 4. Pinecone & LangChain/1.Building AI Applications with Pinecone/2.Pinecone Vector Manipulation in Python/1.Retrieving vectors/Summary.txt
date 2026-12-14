@@ -1,0 +1,10 @@
+In this lesson, you'll learn how to fetch vectors from a Pinecone vector database using their IDs. Here's a quick overview:
+
+Fetching vs. Querying: Fetching retrieves records using IDs, while querying finds similar vectors.
+Using .fetch() Method: Call this method with a list of record IDs to get vector data and metadata.
+Understanding Read Units (RUs): Fetching consumes 1RU per 10 records. Pinecone offers a generous quota for development.
+Namespaces: Fetch vectors from specific namespaces by specifying the namespace argument.
+# Example of fetching vectors
+response = index.fetch(ids=["record1", "record2"])
+vectors = response['vectors']
+Get ready to apply these concepts in the exercises!

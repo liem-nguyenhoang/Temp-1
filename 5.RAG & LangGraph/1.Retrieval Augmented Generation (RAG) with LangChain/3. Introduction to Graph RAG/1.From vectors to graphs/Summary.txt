@@ -1,0 +1,22 @@
+In this lesson, you'll explore how to enhance RAG architecture with graph databases, replacing traditional vector storage. Key points include:
+
+Understanding the limitations of vector-based RAG systems in capturing relationships and handling diverse data.
+Learning how graphs represent entities as nodes and relationships as directional edges.
+Discovering Neo4j as a robust graph database for querying complex relationships.
+Integrating Neo4j with LangChain to build a Graph RAG architecture.
+Here's a code snippet to get started with transforming text data into a graph structure using LLMs:
+
+from langchain import WikipediaLoader, LLMGraphTransformer
+
+# Load and split documents
+loader = WikipediaLoader("large language model")
+documents = loader.load_and_split()
+
+# Define LLM and transform documents
+llm = LLMGraphTransformer(temperature=0)
+graph_docs = llm.convert_to_graph_documents(documents)
+
+# Inspect the graph structure
+for doc in graph_docs:
+    print(doc)
+Dive into creating structured graphs and see how entities and relationships are mapped effectively!

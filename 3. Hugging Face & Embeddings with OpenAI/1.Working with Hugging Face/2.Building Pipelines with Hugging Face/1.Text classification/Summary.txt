@@ -1,0 +1,14 @@
+In this lesson, explore the fundamentals of text classification in machine learning. You'll learn how to categorize text into predefined labels, focusing on:
+
+Sentiment Analysis: Assigns emotional tone, e.g., "I love pineapple on pizza" as Positive.
+Grammatical Correctness: Evaluates grammar, e.g., "He eat pizza every day" as incorrect.
+Question Natural Language Inference (QNLI): Checks if a premise answers a question.
+Dynamic Category Assignment: Uses zero-shot classification for content categorization.
+Here's a simple code snippet for sentiment analysis:
+
+from transformers import pipeline
+
+classifier = pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')
+result = classifier("I dislike pineapple on pizza")
+print(result)
+Tackle challenges like ambiguity and sarcasm with advanced models.

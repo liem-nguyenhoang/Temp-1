@@ -1,0 +1,14 @@
+In this lesson, you'll explore how to develop advanced systems using the OpenAI API, focusing on moderation, validation, and security of content. Key learning points include:
+
+Understanding the moderation endpoint to flag content violations like hate, harassment, and violence.
+Testing moderation with game instructions to see how context affects classification.
+Mitigating prompt injection attacks by limiting input text and output tokens.
+Using guardrails to steer AI responses towards desired topics.
+Here's a code snippet to test moderation:
+
+response = client.moderations.create(
+    input="Exploding Kittens game instructions",
+    categories=["violence"]
+)
+print(response['violence'])  # Output: True or False based on context
+Practice these concepts in the exercises ahead.

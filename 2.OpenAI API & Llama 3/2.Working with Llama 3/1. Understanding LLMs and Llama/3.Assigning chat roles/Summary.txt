@@ -1,0 +1,17 @@
+In this lesson, you'll learn how to refine Llama's responses by assigning specific personalities using chat roles. This is especially useful for creating chatbots with varying user expectations.
+
+Key Points:
+
+Chat Roles: Define system and user roles to guide Llama's responses.
+System Role: Sets the assistant's personality and style.
+User Role: Represents the person asking the question.
+Structured Conversation: Use create_chat_completion to send a list of messages with defined roles.
+Example Code:
+
+messages = [
+    {"role": "system", "content": "You are a business consultant."},
+    {"role": "user", "content": "What are some effective business strategies?"}
+]
+response = llama.create_chat_completion(messages=messages)
+output_text = response['choices'][0]['message']['content']
+Let's practice assigning roles to enhance your chatbot's effectiveness.

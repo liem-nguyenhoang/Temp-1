@@ -1,0 +1,14 @@
+In this lesson, you'll explore advanced techniques for building complex workflows in software development. You'll learn to efficiently implement custom logic using conditional keywords and loops. Key points include:
+
+in: Check if a value exists in a data structure.
+not: Confirm a condition hasn't been met.
+and: Ensure multiple conditions are true.
+or: Evaluate if at least one condition is true.
+Here's a code snippet to illustrate:
+
+shopping_list = []
+for ingredient, quantity in recipe.items():
+    if quantity > pantry.get(ingredient, 0):
+        shopping_list.append(ingredient)
+print(shopping_list)
+Now, apply these techniques to create your own custom workflows!

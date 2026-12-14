@@ -1,0 +1,11 @@
+Dive into creating a Graph RAG chain using LangChain. Here's what you'll learn:
+
+Graph RAG Architecture: Integrate Neo4j graph databases with LangChain to process user inputs.
+Cypher Query Translation: Use LLMs to convert natural language inputs into Cypher queries.
+GraphCypherQAChain: Utilize this class to automate query generation and result summarization.
+Practical Example: Implement a query to find the most accurate model from Wikipedia documents on 'large language models'.
+from langchain import GraphCypherQAChain
+
+chain = GraphCypherQAChain.from_llm(llm, graph_db, verbose=True)
+result = chain("Find the most accurate model")
+Build your own Graph RAG application with these insights!

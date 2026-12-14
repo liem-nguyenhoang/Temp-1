@@ -1,0 +1,13 @@
+In this lesson, you'll explore Retrieval Augmented Generation (RAG) and how it enhances language models with external data. RAG involves embedding user queries to fetch relevant documents, enriching the model's responses with additional context. Key steps include:
+
+Loading documents using LangChain's document loaders.
+Splitting documents into manageable chunks.
+Encoding and storing chunks for efficient retrieval.
+You'll practice loading data from PDFs, CSVs, and HTML using LangChain's loaders.
+
+from langchain.document_loaders import PyPDFLoader
+
+pdf_loader = PyPDFLoader("path/to/your/document.pdf")
+data = pdf_loader.load()
+print(data)
+This setup requires the pypdf package. Dive in and start loading documents for RAG!

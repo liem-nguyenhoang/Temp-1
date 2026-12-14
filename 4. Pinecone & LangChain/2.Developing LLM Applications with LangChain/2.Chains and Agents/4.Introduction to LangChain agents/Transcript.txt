@@ -1,0 +1,14 @@
+Dive into the world of AI agents with this lesson on LangChain's ReAct agents. These agents use language models to perform tasks by reasoning and acting. Here's what you'll learn:
+
+Understand how agents use tools to interact with systems.
+Explore ReAct agents, which think, act, and observe in a loop.
+Implement agents using LangGraph, a LangChain branch for agentic systems.
+Create a ReAct agent to solve math problems using the create_react_agent function.
+from langgraph import create_react_agent, load_tools
+
+llm = initialize_llm()
+tools = load_tools(['llm-math'])
+agent = create_react_agent(llm, tools)
+response = agent.invoke("Find the square root of 101")
+print(response.content)
+Let's start building your own agents!

@@ -1,0 +1,12 @@
+In this lesson, you'll learn how to connect to a Pinecone index and manage it effectively.
+
+Use the .Index() method to connect to your index and manipulate vectors.
+Understand the importance of namespaces for partitioning indexes.
+Learn about organization roles and their permissions in managing indexes.
+Discover how to delete an index and the implications of doing so.
+Here's a quick code snippet to connect to an index:
+
+index = client.Index('your-index-name')
+stats = index.describe_index_stats()
+print(stats)
+Remember, deleting an index removes all its records, so proceed with caution.

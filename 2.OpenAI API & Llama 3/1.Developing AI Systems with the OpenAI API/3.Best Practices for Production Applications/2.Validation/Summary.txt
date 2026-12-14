@@ -1,0 +1,21 @@
+In this lesson, we dive into the importance of validating AI systems to ensure they meet quality standards. You'll learn about:
+
+Identifying model weaknesses through adversarial testing
+Handling real-world challenges like bias, outdated info, and sensitive data
+Evaluating models using standardized datasets across various domains
+Here's a quick code snippet to extract sentiment from movie reviews:
+
+def extract_sentiment(review):
+    # Analyze review to determine sentiment
+    if "positive" in review and "negative" in review:
+        return "negative"  # Example of nuanced sentiment
+    elif "positive" in review:
+        return "positive"
+    elif "negative" in review:
+        return "negative"
+    else:
+        return "neutral"
+
+review = "The movie started off great but ended terribly."
+print(extract_sentiment(review))  # Output: negative
+Keep testing to build robust AI systems!

@@ -1,0 +1,11 @@
+Dive into the world of OpenAI's chat completion models, focusing on text editing and summarization tasks.
+
+Text Editing: Learn to update biographies with new names, pronouns, and job titles using a structured prompt.
+prompt = """Update the following biography:
+Name: John Doe
+Pronouns: he/him
+Job Title: Software Engineer"""
+Text Summarization: Craft concise summaries from long chat transcripts using f-strings for dynamic text insertion.
+Token Management: Understand how max_completion_tokens can control response length and affect costs.
+Cost Calculation: Estimate API costs by calculating token usage and pricing.
+Explore these techniques to enhance text processing with AI.

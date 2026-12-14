@@ -1,0 +1,15 @@
+In this lesson, you'll explore error handling when integrating the OpenAI API into projects. Understanding error types and their causes is crucial for troubleshooting. Key points include:
+
+Common Errors: Learn about InternalServerError, APIConnectionError, APITimeoutError, RateLimitError, ConflictError, AuthenticationError, and BadRequestError.
+Solutions: Check connections, manage request limits, and ensure valid API keys.
+Code Example: Use try and except blocks to manage exceptions and keep your program running smoothly.
+try:
+    # Attempt API call
+    response = openai.api_call()
+except openai.AuthenticationError:
+    print("Check your API key!")
+except openai.RateLimitError:
+    print("Slow down your requests!")
+except Exception as e:
+    print(f"An error occurred: {e}")
+Practice recognizing and handling error messages effectively!

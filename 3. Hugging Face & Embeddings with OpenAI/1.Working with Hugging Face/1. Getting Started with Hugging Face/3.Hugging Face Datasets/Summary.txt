@@ -1,0 +1,19 @@
+In this lesson, you'll explore the Hugging Face Hub's datasets, ideal for various tasks and domains. Discover how to find and fine-tune datasets, focusing on Italian text generation. Key points include:
+
+Use filters to locate datasets by modality and task.
+Preview datasets with dataset cards for metadata insights.
+Utilize SQL queries for dataset manipulation.
+Employ the datasets library in Python for seamless dataset interaction.
+Here's a code snippet to get you started:
+
+from datasets import load_dataset
+
+# Load the dataset
+dataset = load_dataset('your_dataset_path', split='train')
+
+# Filter dataset
+filtered_data = dataset.filter(lambda x: 'bella' in x['text'])
+
+# Select specific rows
+selected_data = filtered_data.select(range(2))
+Now, apply these techniques to enhance your projects!

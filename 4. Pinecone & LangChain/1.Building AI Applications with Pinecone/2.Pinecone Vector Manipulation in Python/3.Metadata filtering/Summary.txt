@@ -1,0 +1,11 @@
+In this lesson, you'll explore how to optimize vector queries using metadata filtering in Pinecone. By leveraging metadata, you can significantly reduce search space and improve query speed. Key points include:
+
+Understanding metadata types: strings, numbers, Booleans, lists
+Using the filter parameter in the .query() method
+Applying equality and other operators for filtering
+Example: Filtering records with 'year' greater than 2019 using $gt
+filter = {
+    'year': {'$gt': 2019}
+}
+results = index.query(filter=filter, include_metadatas=True)
+Dive into exercises to practice these concepts and enhance your querying skills!

@@ -1,0 +1,27 @@
+This lesson covers how to use question-answering models to interact with documents efficiently. You'll learn to automate data extraction and analysis using Document QA.
+
+Understand Document QA: Input a document and a question to generate answers.
+Explore applications in legal, finance, and customer support sectors.
+Implement a case study: Automate HR queries using Hugging Face and pypdf.
+Key steps:
+
+Load PDF with pypdf's PdfReader.
+Extract text using .extract_text() method.
+Set up a Q&A pipeline with distilbert-base model.
+from pypdf import PdfReader
+
+# Load and extract text from PDF
+reader = PdfReader("US-Employee_Policy.pdf")
+document_text = ""
+for page in reader.pages:
+    document_text += page.extract_text()
+
+# Set up question-answering pipeline
+from transformers import pipeline
+qa_pipeline = pipeline("question-answering", model="distilbert-base-uncased")
+
+# Example question
+question = "How many volunteer days are allowed annually?"
+result = qa_pipeline(question=question, context=document_text)
+print(result['answer'])  # Output: 1
+Implement these steps to streamline document interactions in your projects.

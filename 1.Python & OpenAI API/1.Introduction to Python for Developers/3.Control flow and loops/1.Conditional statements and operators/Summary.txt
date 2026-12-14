@@ -1,0 +1,15 @@
+Dive into the essentials of decision-making in Python. Learn how to use comparison operators and conditional statements to guide your code's behavior.
+
+Understand booleans and their role in comparisons
+Use comparison operators like ==, !=, <, <=, >, >=
+Implement if, elif, and else statements for condition handling
+Explore string comparisons based on alphabetical order
+Here's a quick example:
+
+if pasta_quantity >= required_quantity:
+    print("Proceed with the full recipe")
+elif pasta_quantity >= 300:
+    print("Consider a smaller portion")
+else:
+    print("Not enough pasta")
+Master these concepts to control your code's flow efficiently.

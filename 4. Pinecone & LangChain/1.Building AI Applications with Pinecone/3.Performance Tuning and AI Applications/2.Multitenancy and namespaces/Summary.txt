@@ -1,0 +1,16 @@
+In this lesson, you'll dive into the concept of multitenancy in Pinecone and how it optimizes data handling and query performance.
+
+Understand how namespaces allow data separation for security and efficiency.
+Learn to use metadata filtering for cross-tenant queries.
+Explore creating separate indexes for maximum isolation.
+Key focus: Utilizing namespaces to manage data efficiently.
+
+# Example: Upserting vectors into a namespace
+index.upsert(vectors=vector_set1, namespace='namespace1')
+
+# Querying a specific namespace
+results = index.query(query_vector, namespace='namespace1')
+
+# Deleting vectors from a namespace
+index.delete(ids=['vector_id'], namespace='namespace1')
+Discover how these strategies can enhance your data infrastructure!

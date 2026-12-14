@@ -1,0 +1,20 @@
+In this lesson, you'll explore how to optimize document retrieval using dense and sparse methods. Here's what you'll learn:
+
+Dense Retrieval: Encodes entire chunks as dense vectors, capturing semantic meaning but can be computationally intensive.
+Sparse Retrieval: Matches specific keywords, creating sparse vectors, which are more precise and explainable.
+You'll also dive into:
+
+TF-IDF and BM25: Techniques for sparse retrieval, with BM25 improving on TF-IDF by balancing term frequency.
+Here's a quick code snippet to get started with BM25:
+
+from bm25_retriever import BM25Retriever
+
+# Create retriever from text
+retriever = BM25Retriever.from_texts(["Python is a programming language", 
+                                      "Python was created in 1991", 
+                                      "Python is popular for data science"])
+
+# Retrieve relevant content
+results = retriever.retrieve("When was Python created?")
+print(results)
+Now, integrate BM25 into RAG and see how it enhances retrieval accuracy.

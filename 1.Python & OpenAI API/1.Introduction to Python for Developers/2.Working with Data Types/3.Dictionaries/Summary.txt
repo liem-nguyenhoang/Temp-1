@@ -1,0 +1,16 @@
+In this lesson, you'll learn how to use dictionaries in Python to efficiently store and manage paired data. Unlike lists, dictionaries allow you to link items like ingredient names to their quantities, providing a clear relationship between them.
+
+Key points:
+
+Dictionaries consist of key-value pairs.
+Use curly brackets {} to create a dictionary.
+Access values using keys with square brackets [].
+Use .values(), .keys(), and .items() methods for data retrieval.
+Example code to create a dictionary for a recipe:
+
+recipe = {
+    "pasta": 500,
+    "tomato sauce": 200,
+    "garlic": 3
+}
+This lesson will help you understand how to structure related data using dictionaries.

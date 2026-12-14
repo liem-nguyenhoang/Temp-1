@@ -1,0 +1,16 @@
+This lesson covers embedding multiple inputs and handling these embeddings efficiently. You'll work with a dataset of news articles, embedding each headline and storing it back in the dictionary. Key points include:
+
+Extract headlines using list comprehension.
+Batch process embeddings for efficiency.
+Store embeddings using enumerate to loop through responses.
+from sklearn.manifold import TSNE
+import numpy as np
+
+# Extract embeddings
+embeddings = [article['embedding'] for article in articles]
+
+# Perform t-SNE
+tsne = TSNE(n_components=2, perplexity=5)
+embeddings_2d = tsne.fit_transform(np.array(embeddings))
+Visualize embeddings with Matplotlib to see clustering by topic.
+Understand t-SNE for dimensionality reduction.

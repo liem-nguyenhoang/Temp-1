@@ -1,0 +1,16 @@
+In this lesson, you'll explore the fascinating world of AI agents and tools. Here's what you'll learn:
+
+Understand the role of agents as intelligent systems that make decisions and take actions.
+Discover how agents use tools for tasks like data analysis and API communication.
+Learn about the ReAct framework, combining reasoning and action for improved task accuracy.
+Explore LangChain and LangGraph for building AI agents and structuring tasks in workflows.
+Here's a simple example to create a ReAct agent for math:
+
+from langchain_openai import ChatOpenAI
+from langchain_core.tools import tool_module
+from langgraph.prebuilt import create_react_agent
+
+agent = create_react_agent(model=ChatOpenAI(), tool=tool_module.math)
+response = agent.invoke("human", "What is 2 + 2?")
+print(response.content)
+Dive in and start building your own intelligent agents!

@@ -1,0 +1,16 @@
+In this lesson, you'll learn how to enhance your chatbot by integrating an external API. Here's what you'll cover:
+
+Use LangGraph to incorporate a Wikipedia API into your education chatbot.
+Initialize WikipediaAPIWrapper and WikipediaQueryRun to interact with Wikipedia.
+Bind tools to the language model for enriched responses.
+Update the chatbot to use these tools effectively.
+Add and manage tools within the chatbot's graph using ToolNode and tools_condition.
+# Initialize WikipediaAPIWrapper
+api_wrapper = WikipediaAPIWrapper(top_k_results=1)
+
+# Create wikipedia_tool
+wikipedia_tool = WikipediaQueryRun(api_wrapper=api_wrapper)
+
+# Bind tools to language model
+llm_with_tools = llm.bind_tools([wikipedia_tool])
+Explore LangChain's API documentation for more insights.

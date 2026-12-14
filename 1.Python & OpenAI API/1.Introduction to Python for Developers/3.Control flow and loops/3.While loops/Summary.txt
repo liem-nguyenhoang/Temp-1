@@ -1,0 +1,21 @@
+In this lesson, you'll explore the powerful concept of while loops, a crucial tool for executing repetitive tasks as long as a condition is true. Here's a quick breakdown:
+
+While Loop Basics: Similar to if statements but continues to execute as long as the condition is true.
+Practical Example: Add ingredients to a shopping list until all are included.
+Infinite Loops: Avoid by ensuring the condition changes, or use break to exit.
+Enhanced Feedback: Customize output messages based on progress.
+Here's a simple code example:
+
+ingredients_to_add = 5
+items_added = 0
+
+while items_added < ingredients_to_add:
+    items_added += 1
+    remaining = ingredients_to_add - items_added
+    if remaining > 3:
+        print("Several ingredients remaining.")
+    elif remaining > 0:
+        print("Almost done!")
+    else:
+        print("Shopping list complete!")
+Try these concepts in the exercises to solidify your understanding!

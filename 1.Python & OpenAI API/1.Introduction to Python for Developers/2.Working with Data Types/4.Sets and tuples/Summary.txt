@@ -1,0 +1,7 @@
+In this lesson, you'll explore Python's data structures: sets and tuples. These structures help manage unique and immutable data efficiently.
+
+Sets: Store unique items, ideal for de-duplicating data. Created with curly brackets, they allow adding/removing values but not changing them. Fast for searching.
+ingredients_set = {'pasta', 'tomato', 'basil'}
+Tuples: Immutable and ordered, perfect for data that shouldn't change. Created with parentheses, access elements using indices.
+serving_sizes = (1, 2, 3)
+Understand these structures to enhance your data handling skills in Python. Now, you're ready to dive into the exercises!

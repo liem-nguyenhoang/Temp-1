@@ -1,0 +1,11 @@
+Explore the power of Auto classes for advanced text processing tasks. Unlike pipelines, Auto classes give you full control over models and tokenizers, allowing for detailed customization.
+
+AutoModel & AutoTokenizer: Import these classes to load models and tokenizers.
+Model Loading: Use .from_pretrained() to download models for tasks like Sequence Classification.
+Tokenization: Prepare text input by pairing the right tokenizer with your model.
+Custom Pipelines: Combine models and tokenizers for tasks like sentiment analysis.
+from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+model = AutoModelForSequenceClassification.from_pretrained("model-name")
+tokenizer = AutoTokenizer.from_pretrained("model-name")
+Unlock the potential of Auto classes for precise text analysis.

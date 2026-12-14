@@ -1,0 +1,12 @@
+In this lesson, you'll explore the use of chat roles in OpenAI's API to enhance chat models. You'll learn how to:
+
+Differentiate between user, system, and assistant roles.
+Use the system role to guide the assistant's behavior.
+Implement multi-turn conversations by building on previous prompts.
+Here's a basic example of a chat request using roles:
+
+messages = [
+    {"role": "system", "content": "You are a concise Python tutor."},
+    {"role": "user", "content": "Explain list comprehensions."}
+]
+This setup instructs the model to act as a Python tutor, providing concise explanations. By the end of this lesson, you'll understand how to effectively control model interactions using roles.

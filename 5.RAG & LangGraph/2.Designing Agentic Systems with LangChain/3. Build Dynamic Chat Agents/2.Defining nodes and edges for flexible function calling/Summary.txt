@@ -1,0 +1,13 @@
+In this lesson, you'll learn how to integrate tools into a chatbot workflow using two key functions.
+
+Stopping Function: Determines whether to call tools or end the conversation if no tool call is detected in the last message.
+Dynamic Tool Caller: Returns a tool response if a tool call is present or invokes the LLM with the chatbot node otherwise.
+Key steps include:
+
+Importing necessary modules from langgraph.graph
+Defining the should_continue function to manage conversation flow
+Creating the call_model function to handle tool calls
+Building the workflow graph using MessagesState
+def should_continue(state):
+    last_message = state.messages[-1]
+    return "tools" if "wikipedia" in last_message else "END"

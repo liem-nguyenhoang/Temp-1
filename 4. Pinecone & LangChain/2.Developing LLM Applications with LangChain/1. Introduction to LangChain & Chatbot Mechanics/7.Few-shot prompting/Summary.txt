@@ -1,0 +1,18 @@
+In this lesson, you'll enhance your LLM prompting skills by mastering few-shot prompting. You'll learn how to scale prompts with multiple examples using the FewShotPromptTemplate class. Key points include:
+
+Transform datasets into prompt templates for better context
+Structure examples effectively for model input
+Format questions and answers using PromptTemplate
+Integrate user input with examples using a suffix
+Here's a quick code snippet to get you started:
+
+from your_library import FewShotPromptTemplate
+
+# Example data
+examples = [{"question": "What is AI?", "answer": "Artificial Intelligence"}]
+
+# Create and use the few-shot prompt template
+template = FewShotPromptTemplate(examples, "Question: {question}\nAnswer: {answer}\n")
+prompt = template.format(user_input="How does it work?")
+print(prompt)
+Now, try applying these concepts to your own datasets!

@@ -1,0 +1,21 @@
+In this lesson, you'll learn how to create a conversational AI model that remembers past interactions and maintains context, enhancing user experience.
+
+Key Points:
+
+Develop a model that tracks conversation history.
+Implement a conversation class using Llama.
+Use the 'init' method to set up the model and system prompt.
+Define create_completion() to manage user inputs and AI responses.
+Code Example:
+
+class Conversation:
+    def __init__(self, model):
+        self.history = ["System: How can I assist you today?"]
+        self.model = model
+
+    def create_completion(self, user_input):
+        self.history.append(f"User: {user_input}")
+        response = self.model.create_chat_completion(self.history)
+        self.history.append(f"Assistant: {response}")
+        return response
+This setup ensures a seamless, continuous conversation flow.

@@ -1,0 +1,15 @@
+In this lesson, you'll explore how embeddings power recommendation systems, similar to semantic search engines. Here's what you'll learn:
+
+How to embed potential recommendations and a data point
+Calculating cosine distances to find the closest items in vector space
+Using the create_article_text function to format article data
+Embedding articles with create_embeddings for OpenAI models
+Utilizing find_n_closest to sort and find similar articles
+Code Snippet:
+
+def create_article_text(article):
+    return f"{article['headline']} {article['topic']} {article['keywords']}"
+
+article_texts = [create_article_text(a) for a in articles]
+current_text = create_article_text(current_article)
+By the end, you'll understand how to recommend articles based on user history by averaging vectors and filtering out seen articles.

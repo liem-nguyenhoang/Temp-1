@@ -1,0 +1,23 @@
+In this lesson, you'll explore how to make requests to the OpenAI API. Here's what you'll learn:
+
+Understand API endpoints and their role in accessing different services.
+Learn about API authentication using unique keys.
+Discover cost considerations when using APIs.
+Use OpenAI's Python library to interact with the API.
+Here's a simple code snippet to get you started:
+
+import openai
+
+# Instantiate the OpenAI API client
+client = openai.OpenAI()
+
+# Create a request to the chat completions endpoint
+response = client.chat.completions.create(
+    model="text-davinci-003",
+    messages=[{"role": "user", "content": "Define OpenAI API"}]
+)
+
+# Access the model response
+model_response = response.choices[0].message.content
+print(model_response)
+Get ready to make your own API requests!

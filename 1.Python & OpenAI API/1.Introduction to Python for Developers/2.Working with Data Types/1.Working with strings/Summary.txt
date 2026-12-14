@@ -1,0 +1,19 @@
+In this lesson, you'll dive deeper into Python strings, focusing on multi-line strings and string methods. Strings are vital for developers, used in various tasks like text processing and data handling.
+
+Key Points:
+
+Multi-line strings: Use triple quotes for readability and documentation.
+String methods: Tools like .replace(), .lower(), and .upper() help manipulate text.
+Example Code:
+
+# Multi-line string example
+recipe_instruction = """Step 1: Preheat oven to 350°F.
+Step 2: Mix ingredients.
+Step 3: Bake for 30 minutes."""
+
+# Using string methods
+welcome_message = "Hello, George!"
+welcome_message = welcome_message.replace("George", "John")
+ingredient_name = "Sugar"
+print(ingredient_name.lower())  # Outputs: sugar
+Explore these concepts through exercises to solidify your understanding.
